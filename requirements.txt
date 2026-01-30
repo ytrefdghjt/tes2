@@ -1,0 +1,4 @@
+nuitka>=2.4.0
+numpy>=1.26.0
+pygltflib>=1.16.0
+pymeshio>=3.0.0
